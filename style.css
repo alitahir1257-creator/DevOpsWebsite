@@ -1,0 +1,110 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+    transition: 0.3s;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 8%;
+    border-bottom: 1px solid #334155;
+}
+
+span {
+    color: #38bdf8;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px 60px;
+}
+
+.tag {
+    color: #38bdf8;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 68px);
+    margin: 20px 0;
+}
+
+.hero p {
+    line-height: 1.8;
+}
+
+button {
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #7dd3fc;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    padding: 40px 8%;
+}
+
+.card {
+    background: #1e293b;
+    padding: 30px;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+}
+
+.card h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.card p {
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+.light {
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+.light .card {
+    background: white;
+    border-color: #cbd5e1;
+}
+
+#message {
+    color: #38bdf8;
+    margin-top: 15px;
+}
